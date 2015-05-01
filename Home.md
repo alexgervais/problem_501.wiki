@@ -9,6 +9,6 @@ Running on my MacBook Pro (2.8 GHz Intel Core i7 / 16 GB 1600 MHz DDR3) the best
 |_f_(10^3)	|65ms	|63ms	|59ms		|61ms		|24ms			|
 |_f_(10^4)	|160ms	|146ms	|63ms		|75ms		|30ms			|
 |_f_(10^5)	|3.35s	|1.2s	|130ms		|296ms		|150ms			|
-|_f_(10^6)	|   	|1m18s	|1.55s		|1.59s		|872ms			|
+|_f_(10^6)	|5min8s	|1m18s	|1.55s		|1.59s		|872ms			|
 |_f_(10^7)	|-	|-	|46.4s		|34.2s		|13.9s			|
-|_f_(10^8)	|-	|-	|   		|17min45s	|5min50s		|
+|_f_(10^8)	|-	|-	|22min20s	|17min45s	|5min50s		|
